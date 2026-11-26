@@ -1,0 +1,77 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LEWCO Funny Message</title>
+
+    <style>
+        body {
+            background: #101020;
+            color: #00ffff;
+            font-family: Arial, sans-serif;
+            text-align: center;
+            padding: 50px 20px;
+        }
+
+        .message-box {
+            max-width: 500px;
+            margin: 50px auto;
+            padding: 30px;
+            border: 2px solid #00ffff;
+            border-radius: 15px;
+            box-shadow: 0 0 20px #00ffff;
+        }
+
+        h1 {
+            color: #ff00ff;
+        }
+
+        button {
+            background: #00ffff;
+            color: #101020;
+            border: none;
+            padding: 12px 25px;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 16px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="message-box">
+        <h1>😂 LEWCO FUNNY MESSAGE</h1>
+
+        <p id="message">
+            Warning! Your computer has detected a serious shortage of snacks!
+        </p>
+
+        <button onclick="showMessage()">
+            Show Another Message
+        </button>
+    </div>
+
+    <script>
+        const messages = [
+            "Your keyboard is tired. Give it a holiday!",
+            "Breaking news: You are officially awesome!",
+            "Warning! Your computer needs a cup of tea!",
+            "LEWCO has detected excessive laziness!",
+            "Your computer says: Please bring me some snacks!"
+        ];
+
+        function showMessage() {
+            const randomIndex = Math.floor(
+                Math.random() * messages.length
+            );
+
+            document.getElementById("message").textContent =
+                messages[randomIndex];
+        }
+    </script>
+
+</body>
+</html>
